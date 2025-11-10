@@ -25,32 +25,38 @@ npx playwright install
 
 ## ⚙️ 환경 설정
 
-### 로컬 LLM 사용 (Mistral-7b 등)
+### OpenAI API 사용 (기본값)
 
-로컬 LLM을 사용하는 경우 `.env` 파일을 생성하거나 환경 변수로 설정하세요:
+프로젝트 루트에 `.env` 파일을 생성하고 OpenAI API 키를 설정하세요:
+
+```bash
+OPENAI_API_KEY=your_openai_api_key_here
+```
+
+또는 CLI 옵션으로 전달:
+
+```bash
+npm run dev -- test -p "your prompt" -k your_api_key
+```
+
+**중요**: OpenAI API 키는 환경 변수로 설정하는 것을 권장합니다.
+
+### 로컬 LLM 사용 (선택사항)
+
+로컬 LLM을 사용하려면 `.env` 파일에 다음을 추가하세요:
 
 ```bash
 LLM_API_URL=http://127.0.0.1:1234
 LLM_MODEL=mistral-7b
 ```
 
-### OpenAI API 사용
-
-OpenAI API를 사용하는 경우:
-
-```bash
-OPENAI_API_KEY=your_api_key_here
-```
-
 또는 CLI 옵션으로 전달:
 
 ```bash
-# 로컬 LLM 사용
 npm run dev -- test -p "your prompt" -u http://127.0.0.1:1234 -m mistral-7b
-
-# OpenAI API 사용
-npm run dev -- test -p "your prompt" -k your_api_key
 ```
+
+**참고**: API URL이 설정되어 있으면 로컬 LLM이 우선 사용됩니다. OpenAI API를 사용하려면 API URL을 비워두세요.
 
 ## 📖 사용법
 
@@ -99,8 +105,8 @@ npm run dev -- test -p "your prompt" --no-run
 "GitHub 로그인 페이지로 이동하고 로그인 폼이 표시되는지 확인"
 ```
 
-```
-"네이버 메인 페이지로 이동하고 검색창에 '테스트'를 입력한 후 검색 버튼을 클릭"
+```"네이버 메인 페이지로 이동하고 검색창에 '테스트'를 입력한 후 검색 버튼을 클릭
+"
 ```
 
 ## 📂 프로젝트 구조

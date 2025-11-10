@@ -14,6 +14,7 @@ export default defineConfig({
     trace: 'on-first-retry',
     screenshot: 'only-on-failure',
   },
+  timeout: 60000, // 60 seconds for tests that may need more time (e.g., Google search)
   projects: [
     {
       name: 'chromium',

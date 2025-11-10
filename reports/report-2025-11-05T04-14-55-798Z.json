@@ -1,0 +1,19 @@
+{
+  "timestamp": "2025-11-05T04:14:55.797Z",
+  "prompt": "https://manu.kcp.co.kr 로 들어가서 로그인 하고 메인페이지로 가는지 확인해 줘\n참고로 로그인 버튼은 button 태그고 로그인이라고 한글로 적혀져 있어",
+  "testFile": "D:\\cursor\\playwright\\generated-tests\\httpsmanukcpcokr-1762316082375.spec.ts",
+  "results": [
+    {
+      "success": true,
+      "output": "\nRunning 1 test using 1 worker\n\n  ✓  1 httpsmanukcpcokr-1762316082375.spec.ts:4:1 › Navigate to manu.kcp.co.kr and login (2.4s)\n\n  1 passed (6.5s)\n",
+      "testFile": "httpsmanukcpcokr-1762316082375.spec.ts",
+      "duration": 13410
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "passed": 1,
+    "failed": 0,
+    "totalDuration": 13410
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-11-05T04:11:56.201Z",
+  "prompt": "https://manu.kcp.co.kr 로 들어가서 로그인 하고 메인페이지로 가는지 확인해 줘",
+  "testFile": "D:\\cursor\\playwright\\generated-tests\\httpsmanukcpcokr-1762315876296.spec.ts",
+  "results": [
+    {
+      "success": false,
+      "output": "\nRunning 1 test using 1 worker\n\n  ✘  1 httpsmanukcpcokr-1762315876296.spec.ts:4:1 › Navigate to manu.kcp.co.kr and login (30.1s)\n\n\n  1) httpsmanukcpcokr-1762315876296.spec.ts:4:1 › Navigate to manu.kcp.co.kr and login ─────────────\n\n    \u001b[31mTest timeout of 30000ms exceeded.\u001b[39m\n\n    Error: page.click: Test timeout of 30000ms exceeded.\n    Call log:\n    \u001b[2m  - waiting for locator('button[type=\"submit\"]')\u001b[22m\n\n\n      11 |\n      12 |   // Click on the login button\n    > 13 |   await page.click('button[type=\"submit\"]');\n         |              ^\n      14 |\n      15 |   // Wait for the main page to load\n      16 |   await page.waitForLoadState('load');\n        at D:\\cursor\\playwright\\generated-tests\\httpsmanukcpcokr-1762315876296.spec.ts:13:14\n\n    Error Context: ..\\test-results\\httpsmanukcpcokr-176231587-1bb71-to-manu-kcp-co-kr-and-login\\error-context.md\n\n  1 failed\n    httpsmanukcpcokr-1762315876296.spec.ts:4:1 › Navigate to manu.kcp.co.kr and login ──────────────\n",
+      "error": "Command failed: npx playwright test \"httpsmanukcpcokr-1762315876296.spec.ts\" --reporter=list\n",
+      "testFile": "httpsmanukcpcokr-1762315876296.spec.ts",
+      "duration": 39809
+    }
+  ],
+  "summary": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1,
+    "totalDuration": 39809
+  }
+}

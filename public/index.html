@@ -316,23 +316,24 @@
         <div class="content">
             <div class="input-section">
                 <div class="info-box">
-                    <strong>LLM 설정</strong>
-                    로컬 LLM(Mistral-7b 등)을 사용하는 경우 API URL을 입력하세요. OpenAI API를 사용하는 경우 API Key만 입력하면 됩니다.
+                    <strong>OpenAI API 설정</strong>
+                    OpenAI API Key를 입력하세요. 환경변수(OPENAI_API_KEY)에 설정되어 있으면 생략 가능합니다.
+                    <br><small>로컬 LLM을 사용하려면 API URL을 입력하세요 (로컬 LLM 사용 시에만)</small>
                 </div>
 
                 <div class="input-group">
-                    <label for="apiUrl">API URL (로컬 LLM 사용 시, 예: http://127.0.0.1:1234)</label>
-                    <input type="text" id="apiUrl" placeholder="http://127.0.0.1:1234" value="http://127.0.0.1:1234" />
-                </div>
-
-                <div class="input-group">
-                    <label for="model">모델명 (기본값: mistral-7b)</label>
-                    <input type="text" id="model" placeholder="mistral-7b" value="mistral-7b" />
-                </div>
-
-                <div class="input-group">
-                    <label for="apiKey">API Key (선택사항 - 환경변수에 설정되어 있으면 생략 가능)</label>
+                    <label for="apiKey">OpenAI API Key *</label>
                     <input type="text" id="apiKey" placeholder="sk-..." />
+                </div>
+
+                <div class="input-group">
+                    <label for="model">모델명 (기본값: gpt-4)</label>
+                    <input type="text" id="model" placeholder="gpt-4" value="gpt-4" />
+                </div>
+
+                <div class="input-group">
+                    <label for="apiUrl">API URL (로컬 LLM 사용 시에만 입력, 예: http://127.0.0.1:1234)</label>
+                    <input type="text" id="apiUrl" placeholder="로컬 LLM 사용 시에만 입력" value="" />
                 </div>
 
                 <div class="input-group">

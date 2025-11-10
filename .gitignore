@@ -6,4 +6,5 @@ playwright-report/
 test-results/
 generated-tests/
 *.ts.bak
+credentials.json
 

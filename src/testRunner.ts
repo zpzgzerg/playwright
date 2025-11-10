@@ -25,11 +25,14 @@ export class TestRunner {
     const testFileName = path.basename(testFilePath);
 
     try {
-      // Run the specific test file
+      // Use relative path from testDir to avoid path issues
+      const relativePath = path.relative(this.testDir, testFilePath);
+      
+      // Run the specific test file from the test directory
       const { stdout, stderr } = await execAsync(
-        `npx playwright test "${testFilePath}" --reporter=list`,
+        `npx playwright test "${relativePath}" --reporter=list`,
         {
-          cwd: process.cwd(),
+          cwd: this.testDir,
           maxBuffer: 10 * 1024 * 1024, // 10MB
         }
       );
